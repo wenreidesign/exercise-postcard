@@ -1,0 +1,66 @@
+body {
+	background: black;
+	font-family: "Comic Sans MS";
+	display: flex;
+	justify-content: center;
+}
+input,
+button {
+	font: inherit;
+}
+* {
+	border: 1px dashed red;
+	min-height: 10px;
+}
+
+.postcard {
+	background-color: white;
+	width: 400px;
+	height: 300px;
+	padding: 10px;
+	margin: auto;
+}
+
+.postcard-header {
+	display: flex;
+}
+
+.postcard-header img {
+	width: 50px;
+	height: 50px;
+}
+
+.postcard-header h1 {
+	width: 360px;
+	margin: auto;
+}
+
+.postcard-body {
+	display: flex;
+}
+
+.body-left p:first-child {
+	margin-top: 0%;
+}
+
+.body-left,
+.body-right {
+	padding: 5px;
+}
+
+input {
+	width: 100%;
+	border: none;
+	border-bottom: 1px solid gray;
+	padding: 2px 0;
+}
+
+.postcard-footer {
+	text-align: center;
+}
+
+button {
+	background-color: rgb(211, 208, 208);
+	padding: 5px 10px;
+	border: none;
+}
